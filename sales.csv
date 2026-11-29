@@ -1,0 +1,15 @@
+order,region,item,qty,price
+A100,West,juice,5,10
+A101,West,samosa,7,25
+A102,West,juice,1,10
+A103,West,dosa,3,21
+A104,North,idli,7,31
+A105,North,juice,7,10
+A106,South,dosa,5,21
+A107,West,vada,6,70
+A108,South,dosa,4,21
+A109,West,vada,3,70
+A110,North,vada,8,70
+A111,South,samosa,7,25
+A112,West,juice,2,10
+A113,South,dosa,7,21
