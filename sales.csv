@@ -1,0 +1,15 @@
+order,region,item,qty,price
+A100,South,tea,4,21
+A101,East,dosa,5,58
+A102,East,dosa,8,58
+A103,North,vada,3,43
+A104,South,vada,9,43
+A105,West,vada,6,43
+A106,East,vada,7,43
+A107,South,dosa,5,58
+A108,East,tea,6,21
+A109,East,idli,5,71
+A110,West,juice,5,22
+A111,South,tea,8,21
+A112,North,dosa,9,58
+A113,East,tea,6,21
